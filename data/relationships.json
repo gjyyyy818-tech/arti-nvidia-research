@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0.0",
+  "research": {
+    "target": {
+      "id": "nvidia",
+      "legal_name": "NVIDIA Corporation",
+      "security_identifier": "NASDAQ: NVDA"
+    },
+    "research_cutoff": "2026-08-24",
+    "retrieved_at": "2026-08-24",
+    "scope": "这是一个小而完整的公开资料研究样本，覆盖 NVIDIA 的供应商、客户、合作伙伴、投资或被投资关系和竞争对手五类关系。",
+    "out_of_scope": [
+      "未公开的采购金额、合同期限、产能分配、后续持股变化和其他未披露条款。",
+      "仅因新闻共现而猜测出的关系。",
+      "需要登录、付费、验证码或绕过访问限制才能取得的内容。",
+      "投资建议、价格预测或交易建议。"
+    ],
+    "not_investment_advice": true
+  },
+  "scoring_method": {
+    "confidence_score": "表示这条关系被公开证据支持的程度，主要看来源可靠性、关系是否被直接说明、不同主体或多份资料是否互相印证，以及资料时间离研究截点有多近。",
+    "relevance_score": "表示这条关系对 NVIDIA 供应链与合作关系研究的相关程度，主要看关系类型和与研究目标的直接程度，以及是否有采购额、持股比例等可量化信息；不代表商业价值、公司好坏或投资价值。"
+  },
+  "relationships": [
+    {
+      "id": "rel-tsmc-supplier",
+      "counterparty": {
+        "id": "tsmc",
+        "legal_name": "Taiwan Semiconductor Manufacturing Company Limited",
+        "security_identifiers": [
+          "NYSE: TSM",
+          "TWSE: 2330"
+        ]
+      },
+      "relationship_name": "供应商",
+      "relationship_type": "supplier",
+      "subject_id": "tsmc",
+      "object_id": "nvidia",
+      "direction": "TSMC → NVIDIA",
+      "status": "confirmed",
+      "relationship_as_of": "2026-02-25",
+      "confidence_score": 96,
+      "relevance_score": 98,
+      "scoring_rationale": "NVIDIA 的 SEC 年报直接点名 TSMC 为其使用的晶圆代工厂，关系明确；但资料没有披露采购金额、产能分配或合同期限，因此不是满分。",
+      "confirmed_facts": [
+        "NVIDIA 在 FY2026 Form 10-K 中说明，它使用包括 TSMC 在内的晶圆代工厂生产半导体晶圆。"
+      ],
+      "inferences": [],
+      "unknowns": [
+        "资料没有披露 NVIDIA 向 TSMC 采购的数量。",
+        "资料没有说明具体晶圆或产品类别、产能如何分配，以及双方合同持续多久。"
+      ],
+      "source_conflict_status": "未观察到冲突。",
+      "cooccurrence_guard": "只因 NVIDIA 的公开文件直接说明了晶圆代工关系而收录，不因两家公司在同一篇新闻中出现而推断。",
+      "sources": [
+        {
+          "title": "NVIDIA FY2026 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+          "publisher": "NVIDIA Corporation，向美国证券交易委员会提交",
+          "published_at": "2026-02-25",
+          "retrieved_at": "2026-08-24",
+          "evidence_locator": "Item 1，Manufacturing 部分，第 8 页；第二段提到 TSMC。",
+          "access": "SEC EDGAR 公开文件，不需要登录。"
+        }
+      ]
+    },
+    {
+      "id": "rel-amd-peer",
+      "counterparty": {
+        "id": "amd",
+        "legal_name": "Advanced Micro Devices, Inc.",
+        "security_identifiers": [
+          "NASDAQ: AMD"
+        ]
+      },
+      "relationship_name": "竞争对手",
+      "relationship_type": "peer",
+      "subject_id": "amd",
+      "object_id": "nvidia",
+      "direction": "AMD → NVIDIA",
+      "status": "confirmed",
+      "relationship_as_of": "2026-02-25",
+      "confidence_score": 96,
+      "relevance_score": 83,
+      "scoring_rationale": "NVIDIA 的 SEC 年报直接将 AMD 列为当前竞争对手，证据明确；但没有披露双方在细分市场中的份额或产品优劣。",
+      "confirmed_facts": [
+        "NVIDIA 在 FY2026 Form 10-K 中，将 AMD 列为当前竞争对手之一。",
+        "AMD 被列在独立或集成 GPU、定制芯片和其他加速计算解决方案相关的竞争者中，其中包括 AI 解决方案。"
+      ],
+      "inferences": [],
+      "unknowns": [
+        "资料没有说明 AMD 和 NVIDIA 在各细分市场中的份额。",
+        "资料没有说明哪一方在某类产品上更有优势。"
+      ],
+      "source_conflict_status": "未观察到冲突。",
+      "cooccurrence_guard": "只因 NVIDIA 的公开文件直接将 AMD 列为竞争对手而收录。",
+      "sources": [
+        {
+          "title": "NVIDIA FY2026 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+          "publisher": "NVIDIA Corporation，向美国证券交易委员会提交",
+          "published_at": "2026-02-25",
+          "retrieved_at": "2026-08-24",
+          "evidence_locator": "Item 1，Competition 部分，第 8 页；“Our current competitors include”下面第一项提到 AMD。",
+          "access": "SEC EDGAR 公开文件，不需要登录。"
+        }
+      ]
+    },
+    {
+      "id": "rel-coreweave-customer",
+      "counterparty": {
+        "id": "coreweave",
+        "legal_name": "CoreWeave, Inc.",
+        "security_identifiers": [
+          "NASDAQ: CRWV"
+        ]
+      },
+      "relationship_name": "客户",
+      "relationship_type": "customer",
+      "subject_id": "coreweave",
+      "object_id": "nvidia",
+      "direction": "CoreWeave → NVIDIA",
+      "status": "confirmed",
+      "relationship_as_of": "2026-04-22",
+      "quantitative_data_period": "截至 2025-12-31 的年度",
+      "confidence_score": 98,
+      "relevance_score": 93,
+      "scoring_rationale": "CoreWeave 的 SEC 文件直接披露其基础设施使用 NVIDIA GPU，并披露 NVIDIA 占其供应商采购总额的 17%，关系明确且有量化支持。",
+      "confirmed_facts": [
+        "CoreWeave 披露，其基础设施当前使用的 GPU 都是 NVIDIA GPU。",
+        "在截至 2025 年 12 月 31 日的年度中，NVIDIA 占 CoreWeave 供应商采购总额的 17%。"
+      ],
+      "inferences": [],
+      "unknowns": [
+        "资料没有披露采购的 GPU 型号、数量、单价或合同期限。",
+        "不能据此判断未来采购规模，或双方是否存在排他采购合同。"
+      ],
+      "source_conflict_status": "未观察到冲突。",
+      "cooccurrence_guard": "只因 CoreWeave 的监管文件直接披露 GPU 使用和采购关系而收录。",
+      "sources": [
+        {
+          "title": "CoreWeave 2026 Definitive Proxy Statement（DEF 14A）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000191/crwv-20260422.htm",
+          "publisher": "CoreWeave, Inc.，向美国证券交易委员会提交",
+          "published_at": "2026-04-22",
+          "retrieved_at": "2026-08-24",
+          "evidence_locator": "第 61 页，`NVIDIA Related Party Transactions` 下的 `Supplier Arrangement`。",
+          "access": "SEC EDGAR 公开文件，不需要登录。"
+        }
+      ]
+    },
+    {
+      "id": "rel-coreweave-partner",
+      "counterparty": {
+        "id": "coreweave",
+        "legal_name": "CoreWeave, Inc.",
+        "security_identifiers": [
+          "NASDAQ: CRWV"
+        ]
+      },
+      "relationship_name": "合作伙伴",
+      "relationship_type": "partner",
+      "subject_id": "coreweave",
+      "object_id": "nvidia",
+      "direction": "CoreWeave ↔ NVIDIA",
+      "status": "confirmed",
+      "relationship_as_of": "2026-01-26",
+      "confidence_score": 97,
+      "relevance_score": 87,
+      "scoring_rationale": "CoreWeave 的监管文件与 NVIDIA 的官方公告都确认双方合作，来源互相印证；但没有披露已签订单金额、期限或排他性。",
+      "confirmed_facts": [
+        "CoreWeave 的 8-K 披露，CoreWeave 和 NVIDIA 已进入 collaboration framework。",
+        "NVIDIA 的官方公告确认双方正在扩大长期互补关系，并深化基础设施、软件和平台层面的协同。"
+      ],
+      "inferences": [],
+      "unknowns": [
+        "资料没有披露合作框架下已签订单的金额或期限。",
+        "到 2030 年建设超过 5GW AI 工厂，以及后续采用哪些 NVIDIA 平台，都属于未来计划，不能当作已经实现的事实。"
+      ],
+      "source_conflict_status": "未观察到冲突。",
+      "cooccurrence_guard": "两份来源都直接说明双方合作，不是根据共同出现于新闻中推断。",
+      "sources": [
+        {
+          "title": "CoreWeave Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000044/crwv-20260123.htm",
+          "publisher": "CoreWeave, Inc.，向美国证券交易委员会提交",
+          "published_at": "2026-01-26",
+          "retrieved_at": "2026-08-24",
+          "evidence_locator": "`Item 8.01 Other Events`。",
+          "access": "SEC EDGAR 公开文件，不需要登录。"
+        },
+        {
+          "title": "NVIDIA and CoreWeave Strengthen Collaboration to Accelerate Buildout of AI Factories",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories",
+          "publisher": "NVIDIA Corporation",
+          "published_at": "2026-01-26",
+          "retrieved_at": "2026-08-24",
+          "evidence_locator": "公告标题、开头两段，以及双方将深化基础设施、软件和平台协同的说明。",
+          "access": "NVIDIA 官方公开公告，不需要登录。"
+        }
+      ]
+    },
+    {
+      "id": "rel-coreweave-investee",
+      "counterparty": {
+        "id": "coreweave",
+        "legal_name": "CoreWeave, Inc.",
+        "security_identifiers": [
+          "NASDAQ: CRWV"
+        ]
+      },
+      "relationship_name": "被投资方",
+      "relationship_type": "investor_or_investee",
+      "subject_id": "nvidia",
+      "object_id": "coreweave",
+      "direction": "NVIDIA → CoreWeave",
+      "status": "confirmed",
+      "relationship_as_of": "2026-01-23",
+      "confidence_score": 99,
+      "relevance_score": 90,
+      "scoring_rationale": "CoreWeave 的 SEC 文件披露了已完成的股份发行、股份数量、价格和交易金额，NVIDIA 的官方公告也确认投资，证据最具体。",
+      "confirmed_facts": [
+        "CoreWeave 于 2026 年 1 月 23 日完成向 NVIDIA 发行和出售 22,935,780 股 A 类普通股。",
+        "交易价格为每股 87.20 美元，总金额为 20 亿美元现金。",
+        "NVIDIA 于 2026 年 1 月 26 日发布的公告确认了这笔投资。"
+      ],
+      "inferences": [],
+      "unknowns": [
+        "两份资料不能说明 NVIDIA 在研究截点时仍持有多少股份。",
+        "资料没有披露持股期限或未来是否继续投资。",
+        "不能根据这笔交易推断双方未来的财务表现。"
+      ],
+      "source_conflict_status": "未观察到冲突。",
+      "cooccurrence_guard": "只因监管文件直接披露股份购买和发行交易而收录。",
+      "sources": [
+        {
+          "title": "CoreWeave Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000044/crwv-20260123.htm",
+          "publisher": "CoreWeave, Inc.，向美国证券交易委员会提交",
+          "published_at": "2026-01-26",
+          "retrieved_at": "2026-08-24",
+          "evidence_locator": "`Item 3.02 Unregistered Sales of Equity Securities`。",
+          "access": "SEC EDGAR 公开文件，不需要登录。"
+        },
+        {
+          "title": "NVIDIA and CoreWeave Strengthen Collaboration to Accelerate Buildout of AI Factories",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories",
+          "publisher": "NVIDIA Corporation",
+          "published_at": "2026-01-26",
+          "retrieved_at": "2026-08-24",
+          "evidence_locator": "公告开头关于 NVIDIA 向 CoreWeave 投资 20 亿美元的说明。",
+          "access": "NVIDIA 官方公开公告，不需要登录。"
+        }
+      ]
+    }
+  ]
+}
